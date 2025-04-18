@@ -1,5 +1,6 @@
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.LinkedBlockingQueue;
+import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public class Server implements Runnable {
@@ -8,6 +9,8 @@ public class Server implements Runnable {
     private int serverId;
     private volatile boolean running = true;
     private volatile Task currentTask = null;
+    private volatile int currentTaskRemainingTime = 0;
+    private final AtomicBoolean isIdle = new AtomicBoolean(true);
 
     public Server(BlockingQueue<Task> tasks, AtomicInteger waitingPeriod, int serverId) {
         this.tasks = new LinkedBlockingQueue<>(tasks);
@@ -19,7 +22,6 @@ public class Server implements Runnable {
         try {
             tasks.put(task);
             waitingPeriod.addAndGet(task.getServiceTime());
-            System.out.println("[Server " + serverId + "] Added task " + task);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         }
@@ -27,32 +29,49 @@ public class Server implements Runnable {
 
     public void stop() {
         running = false;
+        tasks.clear();
     }
 
     public void run() {
-        while (running || !tasks.isEmpty()) {
+        while (running || !tasks.isEmpty() || currentTask != null) {
             try {
-                Task task = tasks.take();
-                if (task.getId() == -1) break;
+                if (currentTask == null || currentTaskRemainingTime <= 0) {
+                    if (currentTask != null) {
+                        waitingPeriod.addAndGet(-currentTask.getServiceTime());
+                        currentTask = null;
+                    }
 
-                currentTask = task;
-                System.out.println("[Server " + serverId + "] Serving " + task);
-                Thread.sleep(task.getServiceTime() * 1000);
-                waitingPeriod.addAndGet(-task.getServiceTime());
-                currentTask = null;
+                    currentTask = tasks.poll();
+                    if (currentTask != null) {
+                        currentTaskRemainingTime = currentTask.getServiceTime();
+                    } else if (!running) {
+                        break;
+                    }
+                }
+
+                if (currentTask != null) {
+                    Thread.sleep(1000);
+                    currentTaskRemainingTime--;
+                } else {
+                    Thread.sleep(100);
+                }
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
                 break;
             }
         }
-        System.out.println("[Server " + serverId + "] stopped.");
     }
 
     public Task[] getTasks() {
         return tasks.toArray(new Task[0]);
     }
+
     public Task getCurrentTask() {
-        return currentTask;
+        return (currentTask != null && currentTaskRemainingTime > 0) ? currentTask : null;
+    }
+
+    public int getTasksQueueSize() {
+        return tasks.size();
     }
 
     public AtomicInteger getWaitingPeriod() {
@@ -61,5 +80,13 @@ public class Server implements Runnable {
 
     public int getServerId() {
         return serverId;
+    }
+
+    public boolean isIdle() {
+        return isIdle.get();
+    }
+
+    public boolean setIdle(boolean value) {
+        return isIdle.getAndSet(value);
     }
 }

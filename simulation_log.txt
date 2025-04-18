@@ -1,0 +1,170 @@
+Parameters: Clients=15, Servers=4, TimeLimit=30
+Simulation started...
+
+Time: 0
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 1
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 2
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 3
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 4
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 5
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 6
+New task: ID: 15, Arrival time: 6, Service time: 4
+Server 0: [Queued: ID: 15 (Service: 4)]
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 7
+Server 0: [Serving ID: 15, Arrival time: 6, Service time: 4] 
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 8
+New task: ID: 1, Arrival time: 8, Service time: 4
+New task: ID: 6, Arrival time: 8, Service time: 1
+Server 0: [Serving ID: 15, Arrival time: 6, Service time: 4] 
+Server 1: [Queued: ID: 1 (Service: 4)]
+Server 2: [Queued: ID: 6 (Service: 1)]
+Server 3: idle
+Time: 9
+Server 0: [Serving ID: 15, Arrival time: 6, Service time: 4] 
+Server 1: [Serving ID: 1, Arrival time: 8, Service time: 4] 
+Server 2: [Serving ID: 6, Arrival time: 8, Service time: 1] 
+Server 3: idle
+Time: 10
+New task: ID: 10, Arrival time: 10, Service time: 3
+Server 0: [Serving ID: 15, Arrival time: 6, Service time: 4] 
+Server 1: [Serving ID: 1, Arrival time: 8, Service time: 4] 
+Server 2: [Queued: ID: 10 (Service: 3)]
+Server 3: idle
+Time: 11
+New task: ID: 8, Arrival time: 11, Service time: 4
+Server 0: [Queued: ID: 8 (Service: 4)]
+Server 1: [Serving ID: 1, Arrival time: 8, Service time: 4] 
+Server 2: [Serving ID: 10, Arrival time: 10, Service time: 3] 
+Server 3: idle
+Time: 12
+New task: ID: 3, Arrival time: 12, Service time: 1
+Server 0: [Serving ID: 8, Arrival time: 11, Service time: 4] 
+Server 1: [Serving ID: 1, Arrival time: 8, Service time: 4] 
+Server 2: [Serving ID: 10, Arrival time: 10, Service time: 3] 
+Server 3: [Queued: ID: 3 (Service: 1)]
+Time: 13
+Server 0: [Serving ID: 8, Arrival time: 11, Service time: 4] 
+Server 1: idle
+Server 2: [Serving ID: 10, Arrival time: 10, Service time: 3] 
+Server 3: [Serving ID: 3, Arrival time: 12, Service time: 1] 
+Time: 14
+Server 0: [Serving ID: 8, Arrival time: 11, Service time: 4] 
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 15
+Server 0: [Serving ID: 8, Arrival time: 11, Service time: 4] 
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 16
+New task: ID: 9, Arrival time: 16, Service time: 2
+Server 0: [Queued: ID: 9 (Service: 2)]
+Server 1: idle
+Server 2: idle
+Server 3: idle
+Time: 17
+New task: ID: 14, Arrival time: 17, Service time: 5
+Server 0: [Serving ID: 9, Arrival time: 16, Service time: 2] 
+Server 1: [Queued: ID: 14 (Service: 5)]
+Server 2: idle
+Server 3: idle
+Time: 18
+Server 0: [Serving ID: 9, Arrival time: 16, Service time: 2] 
+Server 1: [Serving ID: 14, Arrival time: 17, Service time: 5] 
+Server 2: idle
+Server 3: idle
+Time: 19
+New task: ID: 4, Arrival time: 19, Service time: 4
+New task: ID: 7, Arrival time: 19, Service time: 2
+New task: ID: 13, Arrival time: 19, Service time: 5
+Server 0: [Queued: ID: 4 (Service: 4)]
+Server 1: [Serving ID: 14, Arrival time: 17, Service time: 5] 
+Server 2: [Queued: ID: 7 (Service: 2)]
+Server 3: [Queued: ID: 13 (Service: 5)]
+Time: 20
+New task: ID: 12, Arrival time: 20, Service time: 5
+Server 0: [Serving ID: 4, Arrival time: 19, Service time: 4] 
+Server 1: [Serving ID: 14, Arrival time: 17, Service time: 5] 
+Server 2: [Serving ID: 7, Arrival time: 19, Service time: 2] [Queued: ID: 12 (Service: 5)]
+Server 3: [Serving ID: 13, Arrival time: 19, Service time: 5] 
+Time: 21
+New task: ID: 2, Arrival time: 21, Service time: 5
+Server 0: [Serving ID: 4, Arrival time: 19, Service time: 4] [Queued: ID: 2 (Service: 5)]
+Server 1: [Serving ID: 14, Arrival time: 17, Service time: 5] 
+Server 2: [Serving ID: 7, Arrival time: 19, Service time: 2] [Queued: ID: 12 (Service: 5)]
+Server 3: [Serving ID: 13, Arrival time: 19, Service time: 5] 
+Time: 22
+Server 0: [Serving ID: 4, Arrival time: 19, Service time: 4] [Queued: ID: 2 (Service: 5)]
+Server 1: [Serving ID: 14, Arrival time: 17, Service time: 5] 
+Server 2: [Serving ID: 12, Arrival time: 20, Service time: 5] 
+Server 3: [Serving ID: 13, Arrival time: 19, Service time: 5] 
+Time: 23
+Server 0: [Serving ID: 4, Arrival time: 19, Service time: 4] [Queued: ID: 2 (Service: 5)]
+Server 1: idle
+Server 2: [Serving ID: 12, Arrival time: 20, Service time: 5] 
+Server 3: [Serving ID: 13, Arrival time: 19, Service time: 5] 
+Time: 24
+Server 0: [Serving ID: 2, Arrival time: 21, Service time: 5] 
+Server 1: idle
+Server 2: [Serving ID: 12, Arrival time: 20, Service time: 5] 
+Server 3: [Serving ID: 13, Arrival time: 19, Service time: 5] 
+Time: 25
+New task: ID: 5, Arrival time: 25, Service time: 1
+New task: ID: 11, Arrival time: 25, Service time: 4
+Server 0: [Serving ID: 2, Arrival time: 21, Service time: 5] 
+Server 1: [Queued: ID: 5 (Service: 1)]
+Server 2: [Serving ID: 12, Arrival time: 20, Service time: 5] 
+Server 3: [Queued: ID: 11 (Service: 4)]
+Time: 26
+Server 0: [Serving ID: 2, Arrival time: 21, Service time: 5] 
+Server 1: idle
+Server 2: [Serving ID: 12, Arrival time: 20, Service time: 5] 
+Server 3: [Serving ID: 11, Arrival time: 25, Service time: 4] 
+Time: 27
+Server 0: [Serving ID: 2, Arrival time: 21, Service time: 5] 
+Server 1: idle
+Server 2: idle
+Server 3: [Serving ID: 11, Arrival time: 25, Service time: 4] 
+Time: 28
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: [Serving ID: 11, Arrival time: 25, Service time: 4] 
+Time: 29
+Server 0: idle
+Server 1: idle
+Server 2: idle
+Server 3: [Serving ID: 11, Arrival time: 25, Service time: 4] 
+
+Simulation completed successfully.
