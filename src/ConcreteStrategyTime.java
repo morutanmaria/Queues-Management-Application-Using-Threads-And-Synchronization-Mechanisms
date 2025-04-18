@@ -16,6 +16,4 @@ public class ConcreteStrategyTime implements Strategy {
         desiredServer.addTask(t);
         System.out.println("StrategyTime task" + t + " added to server ID: " + desiredServer.getServerId());
     }
-
-
 }

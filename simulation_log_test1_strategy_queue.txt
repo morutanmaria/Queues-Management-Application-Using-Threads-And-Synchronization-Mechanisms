@@ -1,0 +1,188 @@
+Simulation started...
+
+Time: 0
+Server 0: idle
+Server 1: idle
+Time: 1
+Server 0: idle
+Server 1: idle
+Time: 2
+Server 0: idle
+Server 1: idle
+Time: 3
+Server 0: idle
+Server 1: idle
+Time: 4
+Server 0: idle
+Server 1: idle
+Time: 5
+New task: ID: 3, Arrival time: 5, Service time: 3
+Server 0: [Queued: ID: 3, Arrival time: 5, Service time: 3 ]
+Server 1: idle
+Time: 6
+Server 0: [Serving ID: 3, Arrival time: 5, Service time: 3] 
+Server 1: idle
+Time: 7
+Server 0: [Serving ID: 3, Arrival time: 5, Service time: 3] 
+Server 1: idle
+Time: 8
+Server 0: [Serving ID: 3, Arrival time: 5, Service time: 3] 
+Server 1: idle
+Time: 9
+New task: ID: 2, Arrival time: 9, Service time: 2
+Server 0: [Queued: ID: 2, Arrival time: 9, Service time: 2 ]
+Server 1: idle
+Time: 10
+Server 0: [Serving ID: 2, Arrival time: 9, Service time: 2] 
+Server 1: idle
+Time: 11
+Server 0: [Serving ID: 2, Arrival time: 9, Service time: 2] 
+Server 1: idle
+Time: 12
+Server 0: idle
+Server 1: idle
+Time: 13
+Server 0: idle
+Server 1: idle
+Time: 14
+Server 0: idle
+Server 1: idle
+Time: 15
+Server 0: idle
+Server 1: idle
+Time: 16
+Server 0: idle
+Server 1: idle
+Time: 17
+New task: ID: 1, Arrival time: 17, Service time: 2
+Server 0: [Queued: ID: 1, Arrival time: 17, Service time: 2 ]
+Server 1: idle
+Time: 18
+New task: ID: 4, Arrival time: 18, Service time: 4
+Server 0: [Serving ID: 1, Arrival time: 17, Service time: 2] 
+Server 1: [Queued: ID: 4, Arrival time: 18, Service time: 4 ]
+Time: 19
+Server 0: [Serving ID: 1, Arrival time: 17, Service time: 2] 
+Server 1: [Serving ID: 4, Arrival time: 18, Service time: 4] 
+Time: 20
+Server 0: idle
+Server 1: [Serving ID: 4, Arrival time: 18, Service time: 4] 
+Time: 21
+Server 0: idle
+Server 1: [Serving ID: 4, Arrival time: 18, Service time: 4] 
+Time: 22
+Server 0: idle
+Server 1: [Serving ID: 4, Arrival time: 18, Service time: 4] 
+Time: 23
+Server 0: idle
+Server 1: idle
+Time: 24
+Server 0: idle
+Server 1: idle
+Time: 25
+Server 0: idle
+Server 1: idle
+Time: 26
+Server 0: idle
+Server 1: idle
+Time: 27
+Server 0: idle
+Server 1: idle
+Time: 28
+Server 0: idle
+Server 1: idle
+Time: 29
+Server 0: idle
+Server 1: idle
+Time: 30
+Server 0: idle
+Server 1: idle
+Time: 31
+Server 0: idle
+Server 1: idle
+Time: 32
+Server 0: idle
+Server 1: idle
+Time: 33
+Server 0: idle
+Server 1: idle
+Time: 34
+Server 0: idle
+Server 1: idle
+Time: 35
+Server 0: idle
+Server 1: idle
+Time: 36
+Server 0: idle
+Server 1: idle
+Time: 37
+Server 0: idle
+Server 1: idle
+Time: 38
+Server 0: idle
+Server 1: idle
+Time: 39
+Server 0: idle
+Server 1: idle
+Time: 40
+Server 0: idle
+Server 1: idle
+Time: 41
+Server 0: idle
+Server 1: idle
+Time: 42
+Server 0: idle
+Server 1: idle
+Time: 43
+Server 0: idle
+Server 1: idle
+Time: 44
+Server 0: idle
+Server 1: idle
+Time: 45
+Server 0: idle
+Server 1: idle
+Time: 46
+Server 0: idle
+Server 1: idle
+Time: 47
+Server 0: idle
+Server 1: idle
+Time: 48
+Server 0: idle
+Server 1: idle
+Time: 49
+Server 0: idle
+Server 1: idle
+Time: 50
+Server 0: idle
+Server 1: idle
+Time: 51
+Server 0: idle
+Server 1: idle
+Time: 52
+Server 0: idle
+Server 1: idle
+Time: 53
+Server 0: idle
+Server 1: idle
+Time: 54
+Server 0: idle
+Server 1: idle
+Time: 55
+Server 0: idle
+Server 1: idle
+Time: 56
+Server 0: idle
+Server 1: idle
+Time: 57
+Server 0: idle
+Server 1: idle
+Time: 58
+Server 0: idle
+Server 1: idle
+Time: 59
+Server 0: idle
+Server 1: idle
+
+Simulation ended.
